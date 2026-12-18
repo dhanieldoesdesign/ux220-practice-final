@@ -1,1 +1,54 @@
 <!-- rewrite this document with the required content -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Berners-Lee and the World Wide Web</title>
+
+    <script>
+    class CurrentYear extends HTMLElement {
+      connectedCallback() {
+        this.textContent = new Date().getFullYear();
+      }
+    }
+    customElements.define("current-year", CurrentYear);
+    </script>
+</head>
+
+<body>
+    <main>
+
+        <h1>Tim Berners-Lee</h1>
+
+    <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+        <img
+        src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Sir_Tim_Berners-Lee_%28cropped%29.jpg"
+        alt="Portrait of Sir Tim Berners-Lee, inventor of the World Wide Web"
+        >
+    </a>
+
+    <h2>The inventor of the World Wide Web</h2>
+
+    <dl>
+        <dt>URL (Uniform Resource Locator)</dt>
+        <dd>An addressing system that uniquely identifies the location of a resource on the web.</dd>
+
+        <dt>HTTP (Hypertext Transfer Protocol)</dt>
+        <dd>The application-layer protocol used to request and transmit web documents and data between clients and servers.</dd>
+
+        <dt>HTML (HyperText Markup Language)</dt>
+        <dd>The markup language used to structure content and create hyperlinks within web documents.</dd>
+    </dl>
+
+    </main>
+
+    <footer>
+        <p>&copy; <current-year></current-year> World Wide Web Tribute</p>
+    </footer>
+
+</body>
+
+</html>
